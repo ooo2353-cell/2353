@@ -1,0 +1,305 @@
+﻿<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<title>전기공학과 소개</title>
+
+<style>
+body {
+  font-family: 'Segoe UI', sans-serif;
+  margin: 0;
+}
+
+/* 상단 메뉴 */
+.navbar {
+  background: #1e3a8a;
+  padding: 15px;
+  text-align: center;
+}
+.card-container{
+  display:flex;
+  flex-wrap:wrap;
+  gap:20px;
+  justify-content:center;
+}
+
+.card{
+  background:white;
+  width:250px;
+  padding:20px;
+  border-radius:20px;
+  box-shadow:0 8px 20px rgba(0,0,0,0.15);
+  transition:0.3s;
+  text-align:center;
+}
+
+.card:hover{
+  transform:translateY(-10px);
+}
+
+.navbar button {
+  background: none;
+  border: none;
+  color: white;
+  margin: 0 15px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.navbar button:hover {
+  text-decoration: underline;
+}
+
+/* 내용 */
+.content {
+  display: none;
+  padding: 40px;
+}
+
+.active {
+  display: block;
+}
+</style>
+</head>
+
+<body>
+<div class="hero">
+  <h1>⚡ 전기공학과</h1>
+  <p>미래 기술을 이끄는 핵심 공학 분야</p>
+</div>
+
+<!-- 메뉴 -->
+<div class="navbar">
+  <button onclick="showPage('intro')">학과 소개</button>
+  <button onclick="showPage('study')">배우는 내용</button>
+  <button onclick="showPage('job')">취업 분야</button>
+  <button onclick="showPage('company')">관련 기업</button>
+</div>
+
+<!-- 내용 영역 -->
+<div id="intro" class="content active">
+  <h2>학과 소개</h2>
+ 
+<img src="electric.jpg" style="width:400px; display:block; margin:20px auto; border-radius:10px;">
+
+  <p>전기공학과는 전기 에너지와 전자 기술을 기반으로 다양한 시스템을 설계하고 분석하는 공학 분야입니다. 우리 일상생활에서 사용하는 전기, 스마트폰, 인터넷, 전기자동차 등 대부분의 기술이 전기공학과 밀접하게 관련되어 있습니다. 전류와 전압 같은 기본 개념부터 시작하여, 전력 시스템, 반도체, 통신, 제어 시스템 등 다양한 분야를 학습합니다. 특히 현대 사회에서는 에너지 효율, 신재생 에너지, 인공지능과 결합된 스마트 기술이 중요해지면서 전기공학의 역할이 더욱 커지고 있습니다.</p>
+</div>
+
+<div id="study" class="content">
+  <h2>배우는 내용</h2>
+
+  <img src="aa.jpg" 
+       style="width:400px; display:block; margin:20px auto; border-radius:10px;">
+
+<div class="card-container">
+
+  <div class="card">
+    <h3>⚡ 회로이론</h3>
+    <p>
+      전류와 전압의 관계를 배우고
+      전기 회로를 해석하는 기초 과목
+    </p>
+  </div>
+
+  <div class="card">
+    <h3>🧲 전자기학</h3>
+    <p>
+      전기장과 자기장의 원리를 배우고
+      전자기파를 학습
+    </p>
+  </div>
+
+  <div class="card">
+    <h3>🔋 전력공학</h3>
+    <p>
+      발전과 송배전 시스템을 배우며
+      전력 공급 과정을 이해
+    </p>
+  </div>
+
+  <div class="card">
+    <h3>🤖 제어공학</h3>
+    <p>
+      로봇과 자동화 시스템을
+      제어하는 기술 학습
+    </p>
+  </div>
+
+  <div class="card">
+    <h3>💻 전기기기</h3>
+    <p>
+      직류발전기와 직류전동기의 기본 원리와 구조 이해
+    </p>
+  </div>
+
+</div>
+</div>
+
+<div id="job" class="content">
+
+  <h2>💼 취업 분야 및 자격증</h2>
+
+  <img src="ee.jpg"
+       style="width:400px; display:block; margin:20px auto; border-radius:15px;">
+
+  <div class="card-container">
+
+    <div class="card">
+      <h3>⚡ 전력회사</h3>
+      <p>
+        발전소, 송전 및 배전 시스템을
+        관리하고 운영하는 분야
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>💻 반도체 기업</h3>
+      <p>
+        반도체 설계와 생산 공정을
+        연구하고 개발
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>🚗 자동차 산업</h3>
+      <p>
+        전기차와 자율주행 기술을
+        개발하는 첨단 산업 분야
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>📡 통신 분야</h3>
+      <p>
+        5G, 무선통신,
+        네트워크 장비 개발
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>🤖 로봇·자동화</h3>
+      <p>
+        스마트 공장과 자동화 시스템을
+        설계 및 제어
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>🔋 신재생에너지</h3>
+      <p>
+        태양광, 풍력 등 친환경
+        에너지 시스템 개발
+      </p>
+    </div>
+
+  </div>
+<h2>📜 관련 자격증</h2>
+
+<div class="card-container">
+
+  <div class="card">
+    <h3>⚡ 전기기사</h3>
+    <p>
+      전기설비 설계 및 관리 능력을
+      평가하는 대표 국가기술자격증
+    </p>
+  </div>
+
+  <div class="card">
+    <h3>🔌 전기산업기사</h3>
+    <p>
+      전기 분야 실무 능력을
+      검증하는 자격증
+    </p>
+  </div>
+
+  <div class="card">
+    <h3>💻 정보처리기사</h3>
+    <p>
+      소프트웨어와 프로그래밍 관련
+      기술을 평가하는 자격증
+    </p>
+  </div>
+
+  <div class="card">
+    <h3>🏭 소방설비기사</h3>
+    <p>
+      전기 기반 소방 시스템을
+      설계하고 관리하는 자격증
+    </p>
+  </div>
+
+</div>
+
+</div>
+<div id="company" class="content">
+
+  <h2>🏢 관련 기업</h2>
+
+  <img src="oo.jpg"
+       style="width:400px; display:block; margin:20px auto; border-radius:15px;">
+
+  <div class="card-container">
+
+    <div class="card">
+      <h3>📱 삼성전자</h3>
+      <p>
+        반도체, 스마트폰, 인공지능 기술을
+        개발하는 글로벌 전자 기업
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>💻 LG전자</h3>
+      <p>
+        가전제품과 전자기기를 개발하며
+        전장 사업도 성장 중인 기업
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>⚡ 한국전력공사</h3>
+      <p>
+        국내 전력 공급과 송배전 시스템을
+        운영하는 대표 공기업
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>🚗 현대자동차</h3>
+      <p>
+        전기차와 자율주행 기술을
+        개발하는 글로벌 자동차 기업
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>💾 SK하이닉스</h3>
+      <p>
+        메모리 반도체를 생산하는
+        세계적인 반도체 기업
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>🔋 LS ELECTRIC</h3>
+      <p>
+        스마트 전력기기와 자동화 시스템을
+        개발하는 전력 전문 기업
+      </p>
+    </div>
+
+  </div>
+
+</div><script>
+function showPage(pageId) {
+  let pages = document.querySelectorAll(".content");
+
+  pages.forEach(p => p.classList.remove("active"));
+
+  document.getElementById(pageId).classList.add("active");
+}
+</script>
+
+</body>
+</html>
